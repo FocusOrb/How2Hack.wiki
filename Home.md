@@ -1,0 +1,1 @@
+This is a github repo I made to log my cybersecurity journey. I started out by making a productivity app (the name looks better for users because on github pages) and now I'm going to start learning how to hack. I already started with some capture the flags, but I'm looking at all the ones I got stuck on, and wow, maybe I'm in over my head. No matter. 
