@@ -6,4 +6,4 @@
 5/10/25- I'm getting back into learning how this thing works. I've tried medium with the same fuzz (wfuzz  -c -z file,users.txt -z file,/usr/share/wordlists/metasploit/burnett_top_500.txt  -b 'security=medium; PHPSESSID=994d355aa41140e29a0154511a5bfedb' 'http://localhost/DVWA/vulnerabilities/brute/?username=FUZZ&password=FUZ2Z&Login=Login#'). It was noticeably slower this time. 
 
 
-5/14/25 OTW progress save 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw (pw for 5)
+5/14/25 OTW progress save HWasnPhtq9AVKe0dmk45nxy20cvUa6EG(pw for 6)
